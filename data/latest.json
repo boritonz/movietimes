@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:19:38+13:00",
+  "fetchedAt": "2026-12-26T12:16:05+13:00",
   "errors": {},
   "fallbacks": {
     "silky-orakei": "AdapterError: silky-orakei: no film data on https://www.silkyotter.co.nz/films -- silkyotter.co.nz is a fully client-rendered SPA (Vista 'Lumos' platform) whose film/session API requires a GAS/MovieXchange auth flow this adapter doesn't implement (see module docstring). Falls back to flicks.co.nz via adapters.get_fallback().",
@@ -101,12 +101,6 @@
           "tags": []
         },
         {
-          "title": "An Actor's Revenge",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
           "title": "Beetlejuice",
           "sessions": [],
           "note": null,
@@ -156,12 +150,6 @@
         },
         {
           "title": "Nouvelle Vague",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Pennies from Heaven",
           "sessions": [],
           "note": null,
           "tags": []
@@ -219,9 +207,21 @@
           "sessions": [],
           "note": null,
           "tags": []
+        },
+        {
+          "title": "An Actor's Revenge",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Pennies from Heaven",
+          "sessions": [],
+          "note": null,
+          "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:18:13+13:00",
+      "fetchedAt": "2026-12-26T12:14:46+13:00",
       "sourceUrl": "https://www.flicks.co.nz/cinema/academy-cinemas/"
     },
     "hollywood": {
@@ -313,7 +313,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-25T12:18:14+13:00",
+      "fetchedAt": "2026-12-26T12:14:46+13:00",
       "sourceUrl": "https://ticketing.oz.veezi.com/sessions/?siteToken=fpnccxy3ma159g7z8a3e95asy8"
     },
     "capitol": {
@@ -692,7 +692,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:18:16+13:00",
+      "fetchedAt": "2026-12-26T12:14:47+13:00",
       "sourceUrl": "https://ticketing.oz.veezi.com/sessions/?siteToken=heg709z4rmk2gh10ykam14wxm8"
     },
     "rialto": {
@@ -701,10 +701,6 @@
         {
           "title": "The Debut",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "11:45am"
-            },
             {
               "date": "2026-12-26",
               "time": "3:55pm"
@@ -872,10 +868,6 @@
         {
           "title": "Minotaur",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "11:45am"
-            },
             {
               "date": "2026-12-26",
               "time": "2:25pm"
@@ -1574,10 +1566,6 @@
           "title": "Wild Horse Nine",
           "sessions": [
             {
-              "date": "2026-12-26",
-              "time": "11:45am"
-            },
-            {
               "date": "2026-12-27",
               "time": "12:40pm"
             },
@@ -2155,6 +2143,10 @@
             {
               "date": "2027-02-08",
               "time": "12:45pm"
+            },
+            {
+              "date": "2027-02-09",
+              "time": "10:45am"
             }
           ],
           "note": null,
@@ -2183,7 +2175,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:18:27+13:00",
+      "fetchedAt": "2026-12-26T12:14:58+13:00",
       "sourceUrl": "https://www.rialto.co.nz/cinema/newmarket/sessions"
     },
     "silky-orakei": {
@@ -2250,7 +2242,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:18:29+13:00",
+      "fetchedAt": "2026-12-26T12:15:00+13:00",
       "sourceUrl": "https://www.flicks.co.nz/cinema/silky-otter-cinemas-orakei/"
     },
     "silky-ponsonby": {
@@ -2329,7 +2321,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:18:30+13:00",
+      "fetchedAt": "2026-12-26T12:15:02+13:00",
       "sourceUrl": "https://www.flicks.co.nz/cinema/silky-otter-cinemas-ponsonby/"
     },
     "event-queen": {
@@ -2338,14 +2330,6 @@
         {
           "title": "Avengers: Doomsday",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "10:45am"
-            },
-            {
-              "date": "2026-12-26",
-              "time": "11:40am"
-            },
             {
               "date": "2026-12-26",
               "time": "12:50pm"
@@ -2819,10 +2803,6 @@
           "sessions": [
             {
               "date": "2026-12-26",
-              "time": "11:00am"
-            },
-            {
-              "date": "2026-12-26",
               "time": "12:10pm"
             },
             {
@@ -3068,10 +3048,6 @@
         {
           "title": "Dune: Part Three",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "10:45am"
-            },
             {
               "date": "2026-12-26",
               "time": "12:00pm"
@@ -3417,10 +3393,6 @@
           "sessions": [
             {
               "date": "2026-12-26",
-              "time": "10:40am"
-            },
-            {
-              "date": "2026-12-26",
               "time": "12:30pm"
             },
             {
@@ -3539,39 +3511,8 @@
           "tags": []
         },
         {
-          "title": "Disney's Hexed",
-          "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "11:00am"
-            },
-            {
-              "date": "2026-12-27",
-              "time": "10:45am"
-            },
-            {
-              "date": "2026-12-28",
-              "time": "11:00am"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "11:00am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "11:00am"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
           "title": "The Hunger Games: Sunrise on the Reaping",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "11:30am"
-            },
             {
               "date": "2026-12-26",
               "time": "2:45pm"
@@ -3629,6 +3570,33 @@
           "tags": []
         },
         {
+          "title": "Athimanoharam",
+          "sessions": [
+            {
+              "date": "2026-12-26",
+              "time": "7:35pm"
+            },
+            {
+              "date": "2026-12-27",
+              "time": "7:35pm"
+            },
+            {
+              "date": "2026-12-28",
+              "time": "8:05pm"
+            },
+            {
+              "date": "2026-12-29",
+              "time": "8:05pm"
+            },
+            {
+              "date": "2026-12-30",
+              "time": "8:05pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
           "title": "Focker-In-Law",
           "sessions": [
             {
@@ -3680,27 +3648,23 @@
           "tags": []
         },
         {
-          "title": "Athimanoharam",
+          "title": "Disney's Hexed",
           "sessions": [
             {
-              "date": "2026-12-26",
-              "time": "7:35pm"
-            },
-            {
               "date": "2026-12-27",
-              "time": "7:35pm"
+              "time": "10:45am"
             },
             {
               "date": "2026-12-28",
-              "time": "8:05pm"
+              "time": "11:00am"
             },
             {
               "date": "2026-12-29",
-              "time": "8:05pm"
+              "time": "11:00am"
             },
             {
               "date": "2026-12-30",
-              "time": "8:05pm"
+              "time": "11:00am"
             }
           ],
           "note": null,
@@ -3709,10 +3673,6 @@
         {
           "title": "Wildwood",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "10:45am"
-            },
             {
               "date": "2026-12-28",
               "time": "11:00am"
@@ -3898,7 +3858,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:18:56+13:00",
+      "fetchedAt": "2026-12-26T12:15:26+13:00",
       "sourceUrl": "https://www.eventcinemas.co.nz/cinema/Queen-Street/sessions"
     },
     "event-newmarket": {
@@ -3907,14 +3867,6 @@
         {
           "title": "Avengers: Doomsday",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "10:30am"
-            },
-            {
-              "date": "2026-12-26",
-              "time": "10:45am"
-            },
             {
               "date": "2026-12-26",
               "time": "1:00pm"
@@ -3961,10 +3913,6 @@
             },
             {
               "date": "2026-12-27",
-              "time": "12:15pm"
-            },
-            {
-              "date": "2026-12-27",
               "time": "1:00pm"
             },
             {
@@ -4002,10 +3950,6 @@
             {
               "date": "2026-12-28",
               "time": "10:45am"
-            },
-            {
-              "date": "2026-12-28",
-              "time": "12:15pm"
             },
             {
               "date": "2026-12-28",
@@ -4138,14 +4082,6 @@
         {
           "title": "Jumanji: Open World",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "9:50am"
-            },
-            {
-              "date": "2026-12-26",
-              "time": "10:50am"
-            },
             {
               "date": "2026-12-26",
               "time": "12:45pm"
@@ -4327,6 +4263,10 @@
             },
             {
               "date": "2026-12-27",
+              "time": "12:15pm"
+            },
+            {
+              "date": "2026-12-27",
               "time": "2:30pm"
             },
             {
@@ -4344,6 +4284,10 @@
             {
               "date": "2026-12-27",
               "time": "9:20pm"
+            },
+            {
+              "date": "2026-12-28",
+              "time": "12:15pm"
             },
             {
               "date": "2026-12-28",
@@ -4410,10 +4354,6 @@
           "sessions": [
             {
               "date": "2026-12-26",
-              "time": "9:50am"
-            },
-            {
-              "date": "2026-12-26",
               "time": "12:10pm"
             },
             {
@@ -4447,33 +4387,6 @@
             {
               "date": "2026-12-30",
               "time": "12:10pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Disney's Hexed",
-          "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "10:20am"
-            },
-            {
-              "date": "2026-12-27",
-              "time": "10:20am"
-            },
-            {
-              "date": "2026-12-28",
-              "time": "10:20am"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "10:20am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:20am"
             }
           ],
           "note": null,
@@ -4501,6 +4414,29 @@
             {
               "date": "2026-12-30",
               "time": "9:10pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Disney's Hexed",
+          "sessions": [
+            {
+              "date": "2026-12-27",
+              "time": "10:20am"
+            },
+            {
+              "date": "2026-12-28",
+              "time": "10:20am"
+            },
+            {
+              "date": "2026-12-29",
+              "time": "10:20am"
+            },
+            {
+              "date": "2026-12-30",
+              "time": "10:20am"
             }
           ],
           "note": null,
@@ -4589,7 +4525,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:19:11+13:00",
+      "fetchedAt": "2026-12-26T12:15:39+13:00",
       "sourceUrl": "https://www.eventcinemas.co.nz/cinema/Newmarket-Westfield/sessions"
     },
     "event-stlukes": {
@@ -4598,14 +4534,6 @@
         {
           "title": "Avengers: Doomsday",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "9:50am"
-            },
-            {
-              "date": "2026-12-26",
-              "time": "10:50am"
-            },
             {
               "date": "2026-12-26",
               "time": "12:00pm"
@@ -4931,14 +4859,6 @@
           "sessions": [
             {
               "date": "2026-12-26",
-              "time": "9:30am"
-            },
-            {
-              "date": "2026-12-26",
-              "time": "10:30am"
-            },
-            {
-              "date": "2026-12-26",
               "time": "12:15pm"
             },
             {
@@ -5341,14 +5261,6 @@
           "sessions": [
             {
               "date": "2026-12-26",
-              "time": "9:20am"
-            },
-            {
-              "date": "2026-12-26",
-              "time": "11:35am"
-            },
-            {
-              "date": "2026-12-26",
               "time": "1:50pm"
             },
             {
@@ -5503,53 +5415,6 @@
           "tags": []
         },
         {
-          "title": "Disney's Hexed",
-          "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "9:40am"
-            },
-            {
-              "date": "2026-12-26",
-              "time": "12:05pm"
-            },
-            {
-              "date": "2026-12-27",
-              "time": "9:40am"
-            },
-            {
-              "date": "2026-12-27",
-              "time": "3:10pm"
-            },
-            {
-              "date": "2026-12-28",
-              "time": "9:40am"
-            },
-            {
-              "date": "2026-12-28",
-              "time": "12:05pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "9:40am"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "12:05pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "9:40am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:05pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
           "title": "The Hunger Games: Sunrise on the Reaping",
           "sessions": [
             {
@@ -5597,27 +5462,43 @@
           "tags": []
         },
         {
-          "title": "Focker-In-Law",
+          "title": "Disney's Hexed",
           "sessions": [
             {
               "date": "2026-12-26",
-              "time": "10:00am"
+              "time": "12:05pm"
             },
             {
               "date": "2026-12-27",
-              "time": "10:00am"
+              "time": "9:40am"
+            },
+            {
+              "date": "2026-12-27",
+              "time": "3:10pm"
             },
             {
               "date": "2026-12-28",
-              "time": "10:00am"
+              "time": "9:40am"
+            },
+            {
+              "date": "2026-12-28",
+              "time": "12:05pm"
             },
             {
               "date": "2026-12-29",
-              "time": "10:00am"
+              "time": "9:40am"
+            },
+            {
+              "date": "2026-12-29",
+              "time": "12:05pm"
             },
             {
               "date": "2026-12-30",
-              "time": "10:00am"
+              "time": "9:40am"
+            },
+            {
+              "date": "2026-12-30",
+              "time": "12:05pm"
             }
           ],
           "note": null,
@@ -5651,12 +5532,31 @@
           "tags": []
         },
         {
-          "title": "Little Monsters 2",
+          "title": "Focker-In-Law",
           "sessions": [
             {
-              "date": "2026-12-26",
-              "time": "9:50am"
+              "date": "2026-12-27",
+              "time": "10:00am"
             },
+            {
+              "date": "2026-12-28",
+              "time": "10:00am"
+            },
+            {
+              "date": "2026-12-29",
+              "time": "10:00am"
+            },
+            {
+              "date": "2026-12-30",
+              "time": "10:00am"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Little Monsters 2",
+          "sessions": [
             {
               "date": "2026-12-27",
               "time": "9:50am"
@@ -5823,7 +5723,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:19:35+13:00",
+      "fetchedAt": "2026-12-26T12:16:03+13:00",
       "sourceUrl": "https://www.eventcinemas.co.nz/cinema/st-lukes/sessions"
     },
     "reading-newlynn": {
@@ -5896,7 +5796,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:19:37+13:00",
+      "fetchedAt": "2026-12-26T12:16:04+13:00",
       "sourceUrl": "https://www.flicks.co.nz/cinema/reading-lynnmall/"
     },
     "bridgeway": {
@@ -6140,10 +6040,6 @@
           "title": "Once Upon A Time In A Cinema",
           "sessions": [
             {
-              "date": "2026-12-26",
-              "time": "10:40am"
-            },
-            {
               "date": "2026-12-27",
               "time": "10:40am"
             },
@@ -6255,10 +6151,6 @@
           "sessions": [
             {
               "date": "2026-12-26",
-              "time": "10:50am"
-            },
-            {
-              "date": "2026-12-26",
               "time": "3:30pm"
             },
             {
@@ -6332,10 +6224,6 @@
         {
           "title": "The Lost Children of Tuam",
           "sessions": [
-            {
-              "date": "2026-12-26",
-              "time": "10:30am"
-            },
             {
               "date": "2026-12-26",
               "time": "12:35pm"
@@ -6433,10 +6321,6 @@
           "sessions": [
             {
               "date": "2026-12-26",
-              "time": "12:15pm"
-            },
-            {
-              "date": "2026-12-26",
               "time": "5:20pm"
             },
             {
@@ -6506,10 +6390,6 @@
           "title": "ZERO A.D.: The Birth of Christ",
           "sessions": [
             {
-              "date": "2026-12-26",
-              "time": "10:20am"
-            },
-            {
               "date": "2026-12-27",
               "time": "10:35am"
             }
@@ -6518,7 +6398,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-25T12:19:38+13:00",
+      "fetchedAt": "2026-12-26T12:16:05+13:00",
       "sourceUrl": "https://ticketing.oz.veezi.com/sessions/?siteToken=cf4esppshx7mcjpd1c5j74xc70"
     }
   }
