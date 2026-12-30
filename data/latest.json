@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T15:07:52+13:00",
+  "fetchedAt": "2026-12-30T13:01:32+13:00",
   "errors": {},
   "fallbacks": {
     "silky-orakei": "AdapterError: silky-orakei: no film data on https://www.silkyotter.co.nz/films -- silkyotter.co.nz is a fully client-rendered SPA (Vista 'Lumos' platform) whose film/session API requires a GAS/MovieXchange auth flow this adapter doesn't implement (see module docstring). Falls back to flicks.co.nz via adapters.get_fallback().",
@@ -10,12 +10,6 @@
     "academy": {
       "cinemaId": "academy",
       "films": [
-        {
-          "title": "Dune: Part Three",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
         {
           "title": "I Play Rocky",
           "sessions": [],
@@ -89,18 +83,6 @@
           "tags": []
         },
         {
-          "title": "Boogie Nights",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Fallen Angels",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
           "title": "Altered States",
           "sessions": [],
           "note": null,
@@ -114,6 +96,12 @@
         },
         {
           "title": "Body Heat",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Boogie Nights",
           "sessions": [],
           "note": null,
           "tags": []
@@ -137,19 +125,7 @@
           "tags": []
         },
         {
-          "title": "Jacquot de Nantes",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
           "title": "Kiss of the Spider Woman (1985)",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "L'Eclisse",
           "sessions": [],
           "note": null,
           "tags": []
@@ -197,13 +173,31 @@
           "tags": []
         },
         {
-          "title": "Inland Empire",
+          "title": "Jacquot de Nantes",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "L'Eclisse",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Fallen Angels",
           "sessions": [],
           "note": null,
           "tags": []
         },
         {
           "title": "Human Traffic",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Inland Empire",
           "sessions": [],
           "note": null,
           "tags": []
@@ -257,6 +251,18 @@
           "tags": []
         },
         {
+          "title": "Breakfast at Tiffany's",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Gold Diggers of 1933",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
           "title": "Goodfellas",
           "sessions": [],
           "note": null,
@@ -264,6 +270,12 @@
         },
         {
           "title": "Hannah and Her Sisters",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "My Night at Maud's",
           "sessions": [],
           "note": null,
           "tags": []
@@ -281,67 +293,13 @@
           "tags": []
         },
         {
-          "title": "Primetime",
+          "title": "South Park: Bigger Longer & Uncut",
           "sessions": [],
           "note": null,
           "tags": []
         },
         {
           "title": "Tangerine",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "We're All Going to the World's Fair",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Breakfast at Tiffany's",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Coffee and Cigarettes",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Don't Look Now",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Gold Diggers of 1933",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "My Night at Maud's",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Pennies from Heaven",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Requiem for a Dream",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "South Park: Bigger Longer & Uncut",
           "sessions": [],
           "note": null,
           "tags": []
@@ -363,14 +321,37 @@
           "sessions": [],
           "note": null,
           "tags": []
+        },
+        {
+          "title": "Pennies from Heaven",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Primetime",
+          "sessions": [],
+          "note": null,
+          "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:06:54+13:00",
+      "fetchedAt": "2026-12-30T13:00:16+13:00",
       "sourceUrl": "https://www.flicks.co.nz/cinema/academy-cinemas/"
     },
     "hollywood": {
       "cinemaId": "hollywood",
       "films": [
+        {
+          "title": "A Fistful of Dollars (1964) *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-17",
+              "time": "4:00pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
         {
           "title": "Artificial (2027) Advance Screening",
           "sessions": [
@@ -409,6 +390,39 @@
           ]
         },
         {
+          "title": "For a Few Dollars More (1965) *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-24",
+              "time": "6:30pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Gran Torino (2008) 35mm *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-23",
+              "time": "3:30pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Honkytonk Man (1982) *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-28",
+              "time": "7:30pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
           "title": "Letterboxd Presents: Tangles (2026)",
           "sessions": [
             {
@@ -425,6 +439,17 @@
             {
               "date": "2027-01-20",
               "time": "7:30pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Million Dollar Baby (2003) 35mm *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-30",
+              "time": "6:30pm"
             }
           ],
           "note": null,
@@ -455,9 +480,53 @@
           "tags": [
             "event"
           ]
+        },
+        {
+          "title": "The Good, the Bad and the Ugly (1966) *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-10",
+              "time": "6:30pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "The Outlaw Josey Wales (1976) *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-31",
+              "time": "6:30pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Unforgiven (1992) *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-22",
+              "time": "8:00pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Where Eagles Dare (1968) *Eastwood",
+          "sessions": [
+            {
+              "date": "2027-01-16",
+              "time": "4:00pm"
+            }
+          ],
+          "note": null,
+          "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:06:55+13:00",
+      "fetchedAt": "2026-12-30T13:00:17+13:00",
       "sourceUrl": "https://ticketing.oz.veezi.com/sessions/?siteToken=fpnccxy3ma159g7z8a3e95asy8"
     },
     "capitol": {
@@ -707,10 +776,6 @@
           "title": "The Chronology of Water",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "8:00pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "5:45pm"
             },
@@ -733,10 +798,6 @@
         {
           "title": "The Debut",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "5:50pm"
-            },
             {
               "date": "2026-12-30",
               "time": "8:10pm"
@@ -805,7 +866,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:06:56+13:00",
+      "fetchedAt": "2026-12-30T13:00:19+13:00",
       "sourceUrl": "https://ticketing.oz.veezi.com/sessions/?siteToken=heg709z4rmk2gh10ykam14wxm8"
     },
     "rialto": {
@@ -814,22 +875,6 @@
         {
           "title": "The Debut",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "3:20pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:25pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:40pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:05am"
-            },
             {
               "date": "2026-12-30",
               "time": "3:20pm"
@@ -1018,18 +1063,6 @@
           "title": "Minotaur",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "5:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:30pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:05am"
-            },
-            {
               "date": "2026-12-30",
               "time": "2:50pm"
             },
@@ -1185,14 +1218,6 @@
           "title": "Dune: Part Three",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "8:20pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:20pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "8:30pm"
             },
@@ -1304,18 +1329,6 @@
           "title": "Avengers: Doomsday",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "3:05pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:20pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:05pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "3:05pm"
             },
@@ -1403,10 +1416,6 @@
           "title": "The Chronology Of Water",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "5:45pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "12:55pm"
             },
@@ -1490,14 +1499,6 @@
           "title": "The Lost Children Of Tuam",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "6:05pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:25pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "6:05pm"
             },
@@ -1553,14 +1554,6 @@
           "title": "Silent Friend",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "3:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:35pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "3:30pm"
             },
@@ -1612,10 +1605,6 @@
           "title": "You Can See Everything",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "8:00pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "2:20pm"
             },
@@ -1654,106 +1643,6 @@
             {
               "date": "2027-01-12",
               "time": "2:35pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Wild Horse Nine",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "10:00am"
-            },
-            {
-              "date": "2026-12-31",
-              "time": "10:00am"
-            },
-            {
-              "date": "2027-01-03",
-              "time": "10:20am"
-            },
-            {
-              "date": "2027-01-04",
-              "time": "10:00am"
-            },
-            {
-              "date": "2027-01-05",
-              "time": "10:20am"
-            },
-            {
-              "date": "2027-01-07",
-              "time": "10:20am"
-            },
-            {
-              "date": "2027-01-08",
-              "time": "3:35pm"
-            },
-            {
-              "date": "2027-01-09",
-              "time": "10:30am"
-            },
-            {
-              "date": "2027-01-10",
-              "time": "10:00am"
-            },
-            {
-              "date": "2027-01-11",
-              "time": "2:55pm"
-            },
-            {
-              "date": "2027-01-12",
-              "time": "8:00pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Behemoth!",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "10:00am"
-            },
-            {
-              "date": "2027-01-02",
-              "time": "10:15am"
-            },
-            {
-              "date": "2027-01-06",
-              "time": "10:00am"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Wicker",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "12:35pm"
-            },
-            {
-              "date": "2026-12-31",
-              "time": "4:25pm"
-            },
-            {
-              "date": "2027-01-04",
-              "time": "4:05pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "The Fox",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "10:05am"
             }
           ],
           "note": null,
@@ -2038,6 +1927,53 @@
           "tags": []
         },
         {
+          "title": "Wild Horse Nine",
+          "sessions": [
+            {
+              "date": "2026-12-31",
+              "time": "10:00am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "10:20am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "10:00am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "10:20am"
+            },
+            {
+              "date": "2027-01-07",
+              "time": "10:20am"
+            },
+            {
+              "date": "2027-01-08",
+              "time": "3:35pm"
+            },
+            {
+              "date": "2027-01-09",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-10",
+              "time": "10:00am"
+            },
+            {
+              "date": "2027-01-11",
+              "time": "2:55pm"
+            },
+            {
+              "date": "2027-01-12",
+              "time": "8:00pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
           "title": "Whispers In The Woods",
           "sessions": [
             {
@@ -2051,6 +1987,21 @@
             {
               "date": "2027-01-05",
               "time": "10:15am"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Wicker",
+          "sessions": [
+            {
+              "date": "2026-12-31",
+              "time": "4:25pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "4:05pm"
             }
           ],
           "note": null,
@@ -2214,6 +2165,21 @@
             {
               "date": "2027-01-13",
               "time": "8:10pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Behemoth!",
+          "sessions": [
+            {
+              "date": "2027-01-02",
+              "time": "10:15am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "10:00am"
             }
           ],
           "note": null,
@@ -2659,13 +2625,17 @@
             {
               "date": "2027-02-11",
               "time": "12:45pm"
+            },
+            {
+              "date": "2027-02-13",
+              "time": "7:30pm"
             }
           ],
           "note": null,
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:07:05+13:00",
+      "fetchedAt": "2026-12-30T13:00:30+13:00",
       "sourceUrl": "https://www.rialto.co.nz/cinema/newmarket/sessions"
     },
     "silky-orakei": {
@@ -2690,13 +2660,13 @@
           "tags": []
         },
         {
-          "title": "The Angry Birds Movie 3",
+          "title": "Dr. Seuss' The Cat in the Hat",
           "sessions": [],
           "note": null,
           "tags": []
         },
         {
-          "title": "Dr. Seuss' The Cat in the Hat",
+          "title": "The Angry Birds Movie 3",
           "sessions": [],
           "note": null,
           "tags": []
@@ -2714,6 +2684,12 @@
           "tags": []
         },
         {
+          "title": "Werwulf",
+          "sessions": [],
+          "note": null,
+          "tags": []
+        },
+        {
           "title": "Ink",
           "sessions": [],
           "note": null,
@@ -2724,9 +2700,15 @@
           "sessions": [],
           "note": null,
           "tags": []
+        },
+        {
+          "title": "Artificial",
+          "sessions": [],
+          "note": null,
+          "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:07:07+13:00",
+      "fetchedAt": "2026-12-30T13:00:32+13:00",
       "sourceUrl": "https://www.flicks.co.nz/cinema/silky-otter-cinemas-orakei/"
     },
     "silky-ponsonby": {
@@ -2751,13 +2733,13 @@
           "tags": []
         },
         {
-          "title": "The Angry Birds Movie 3",
+          "title": "Dr. Seuss' The Cat in the Hat",
           "sessions": [],
           "note": null,
           "tags": []
         },
         {
-          "title": "Dr. Seuss' The Cat in the Hat",
+          "title": "The Angry Birds Movie 3",
           "sessions": [],
           "note": null,
           "tags": []
@@ -2805,7 +2787,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:07:09+13:00",
+      "fetchedAt": "2026-12-30T13:00:34+13:00",
       "sourceUrl": "https://www.flicks.co.nz/cinema/silky-otter-cinemas-ponsonby/"
     },
     "event-queen": {
@@ -2814,66 +2796,6 @@
         {
           "title": "Avengers: Doomsday",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "3:00pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "3:00pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "4:00pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "4:45pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:20pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:20pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:20pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "7:15pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:00pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:20pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "9:30pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "11:00am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "11:45am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:40pm"
-            },
             {
               "date": "2026-12-30",
               "time": "1:30pm"
@@ -3262,30 +3184,6 @@
           "title": "Jumanji: Open World",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "3:00pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "4:45pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:50pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:30pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "11:00am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:10pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "1:50pm"
             },
@@ -3504,38 +3402,6 @@
         {
           "title": "Dune: Part Three",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "3:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "4:00pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:35pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:45pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "7:20pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:45pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "11:40am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:20pm"
-            },
             {
               "date": "2026-12-30",
               "time": "2:50pm"
@@ -3792,14 +3658,6 @@
           "title": "The Angry Birds Movie 3",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "5:00pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:30pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "2:45pm"
             },
@@ -3899,14 +3757,6 @@
           "title": "King (Hindi)",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "4:10pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "7:15pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "4:10pm"
             },
@@ -3953,14 +3803,6 @@
         {
           "title": "The Hunger Games: Sunrise on the Reaping",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "7:30pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "11:30am"
-            },
             {
               "date": "2026-12-30",
               "time": "2:45pm"
@@ -4057,10 +3899,6 @@
           "title": "Athimanoharam",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "8:05pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "8:05pm"
             },
@@ -4100,10 +3938,6 @@
           "title": "Focker-In-Law",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "6:00pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "1:50pm"
             },
@@ -4138,32 +3972,6 @@
             {
               "date": "2027-01-06",
               "time": "5:30pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Disney's Hexed",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "11:00am"
-            },
-            {
-              "date": "2026-12-31",
-              "time": "10:50am"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Wildwood",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "11:00am"
             }
           ],
           "note": null,
@@ -4231,6 +4039,17 @@
             {
               "date": "2027-01-06",
               "time": "12:50pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Disney's Hexed",
+          "sessions": [
+            {
+              "date": "2026-12-31",
+              "time": "10:50am"
             }
           ],
           "note": null,
@@ -4494,7 +4313,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:07:26+13:00",
+      "fetchedAt": "2026-12-30T13:00:54+13:00",
       "sourceUrl": "https://www.eventcinemas.co.nz/cinema/Queen-Street/sessions"
     },
     "event-newmarket": {
@@ -4503,42 +4322,6 @@
         {
           "title": "Avengers: Doomsday",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "4:15pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:40pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:20pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "7:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "7:45pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "9:30pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:40am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:45am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:15pm"
-            },
             {
               "date": "2026-12-30",
               "time": "1:00pm"
@@ -4570,6 +4353,266 @@
             {
               "date": "2026-12-30",
               "time": "9:10pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "10:30am"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "1:00pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "4:30pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "12:40pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "1:00pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "6:20pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "7:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "9:00pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "1:00pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "6:20pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "7:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "9:00pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "1:00pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "6:20pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "7:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "9:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "11:30am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "1:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "6:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "7:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "11:30am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "1:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "6:20pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "7:30pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "1:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "6:20pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "7:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:00pm"
             }
           ],
           "note": null,
@@ -4578,34 +4621,6 @@
         {
           "title": "Jumanji: Open World",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "3:35pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "4:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "7:20pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "9:40am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:50am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:30pm"
-            },
             {
               "date": "2026-12-30",
               "time": "1:40pm"
@@ -4625,6 +4640,198 @@
             {
               "date": "2026-12-30",
               "time": "7:20pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "9:40am"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "12:30pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2:15pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "3:20pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "5:00pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "6:10pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "9:50am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "3:40pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "4:50pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "6:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "7:35pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "9:50am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "3:40pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "4:50pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "6:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "9:50am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "3:40pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "5:00pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "6:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "7:50pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:50am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "3:40pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "5:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "6:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:50am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "3:40pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "4:50pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "6:30pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "7:40pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:50am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "3:40pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "4:50pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "6:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "7:35pm"
             }
           ],
           "note": null,
@@ -4633,18 +4840,6 @@
         {
           "title": "Dune: Part Three",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "4:00pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:50pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "9:10pm"
-            },
             {
               "date": "2026-12-30",
               "time": "2:30pm"
@@ -4664,6 +4859,150 @@
             {
               "date": "2026-12-30",
               "time": "9:30pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2:00pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "5:45pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "5:45pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "9:20pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "9:20pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "9:20pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:20pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:20pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "4:15pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:20pm"
             }
           ],
           "note": null,
@@ -4673,38 +5012,32 @@
           "title": "The Hunger Games: Sunrise on the Reaping",
           "sessions": [
             {
-              "date": "2026-12-29",
+              "date": "2026-12-30",
               "time": "9:10pm"
             },
             {
-              "date": "2026-12-30",
+              "date": "2027-01-01",
               "time": "9:10pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "The Angry Birds Movie 3",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "9:50am"
             },
             {
-              "date": "2026-12-30",
-              "time": "12:10pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Disney's Hexed",
-          "sessions": [
+              "date": "2027-01-02",
+              "time": "9:10pm"
+            },
             {
-              "date": "2026-12-30",
-              "time": "10:20am"
+              "date": "2027-01-03",
+              "time": "9:10pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:10pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:10pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:10pm"
             }
           ],
           "note": null,
@@ -4718,16 +5051,154 @@
               "time": "10:20am"
             },
             {
+              "date": "2026-12-31",
+              "time": "12:00pm"
+            },
+            {
               "date": "2027-01-01",
               "time": "10:20am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "12:00pm"
             },
             {
               "date": "2027-01-02",
               "time": "10:20am"
             },
             {
+              "date": "2027-01-02",
+              "time": "12:00pm"
+            },
+            {
               "date": "2027-01-03",
               "time": "10:20am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "10:20am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "10:20am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "10:20am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:00pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "The Angry Birds Movie 3",
+          "sessions": [
+            {
+              "date": "2026-12-31",
+              "time": "9:20am"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "11:45am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "9:20am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "11:40am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "11:50am"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Disney's Hexed",
+          "sessions": [
+            {
+              "date": "2026-12-31",
+              "time": "9:25am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "9:25am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "9:25am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "9:25am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:25am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:25am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:25am"
             }
           ],
           "note": null,
@@ -4793,7 +5264,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:07:34+13:00",
+      "fetchedAt": "2026-12-30T13:01:09+13:00",
       "sourceUrl": "https://www.eventcinemas.co.nz/cinema/Newmarket-Westfield/sessions"
     },
     "event-stlukes": {
@@ -4802,38 +5273,6 @@
         {
           "title": "Avengers: Doomsday",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "3:15pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:25pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "7:30pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:40pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "9:50am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:50am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:00pm"
-            },
             {
               "date": "2026-12-30",
               "time": "1:00pm"
@@ -4872,11 +5311,23 @@
             },
             {
               "date": "2026-12-31",
+              "time": "12:20pm"
+            },
+            {
+              "date": "2026-12-31",
               "time": "1:20pm"
             },
             {
               "date": "2026-12-31",
               "time": "2:20pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "3:30pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "4:30pm"
             },
             {
               "date": "2026-12-31",
@@ -4892,6 +5343,10 @@
             },
             {
               "date": "2027-01-01",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-01",
               "time": "12:45pm"
             },
             {
@@ -4900,7 +5355,15 @@
             },
             {
               "date": "2027-01-01",
+              "time": "3:30pm"
+            },
+            {
+              "date": "2027-01-01",
               "time": "5:15pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "6:45pm"
             },
             {
               "date": "2027-01-01",
@@ -4908,7 +5371,19 @@
             },
             {
               "date": "2027-01-02",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-02",
               "time": "10:40am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "12:45pm"
             },
             {
               "date": "2027-01-02",
@@ -4916,7 +5391,15 @@
             },
             {
               "date": "2027-01-02",
+              "time": "3:30pm"
+            },
+            {
+              "date": "2027-01-02",
               "time": "5:15pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "6:45pm"
             },
             {
               "date": "2027-01-02",
@@ -4924,7 +5407,19 @@
             },
             {
               "date": "2027-01-03",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-03",
               "time": "10:40am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:40pm"
             },
             {
               "date": "2027-01-03",
@@ -4932,7 +5427,15 @@
             },
             {
               "date": "2027-01-03",
+              "time": "3:30pm"
+            },
+            {
+              "date": "2027-01-03",
               "time": "5:15pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "6:45pm"
             },
             {
               "date": "2027-01-03",
@@ -4940,7 +5443,19 @@
             },
             {
               "date": "2027-01-04",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-04",
               "time": "10:40am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:40pm"
             },
             {
               "date": "2027-01-04",
@@ -4948,7 +5463,15 @@
             },
             {
               "date": "2027-01-04",
+              "time": "3:30pm"
+            },
+            {
+              "date": "2027-01-04",
               "time": "5:15pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "6:45pm"
             },
             {
               "date": "2027-01-04",
@@ -4956,11 +5479,27 @@
             },
             {
               "date": "2027-01-05",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-05",
               "time": "10:40am"
             },
             {
               "date": "2027-01-05",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:40pm"
+            },
+            {
+              "date": "2027-01-05",
               "time": "2:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "3:30pm"
             },
             {
               "date": "2027-01-05",
@@ -4968,7 +5507,15 @@
             },
             {
               "date": "2027-01-05",
+              "time": "6:45pm"
+            },
+            {
+              "date": "2027-01-05",
               "time": "8:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:30am"
             },
             {
               "date": "2027-01-06",
@@ -4976,11 +5523,27 @@
             },
             {
               "date": "2027-01-06",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:40pm"
+            },
+            {
+              "date": "2027-01-06",
               "time": "2:00pm"
             },
             {
               "date": "2027-01-06",
+              "time": "3:30pm"
+            },
+            {
+              "date": "2027-01-06",
               "time": "5:15pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "6:45pm"
             },
             {
               "date": "2027-01-06",
@@ -4993,38 +5556,6 @@
         {
           "title": "Jumanji: Open World",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "3:05pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "4:15pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:50pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "7:10pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "9:00pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "9:30am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:30am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "12:15pm"
-            },
             {
               "date": "2026-12-30",
               "time": "1:20pm"
@@ -5055,7 +5586,15 @@
             },
             {
               "date": "2026-12-31",
+              "time": "11:15am"
+            },
+            {
+              "date": "2026-12-31",
               "time": "12:30pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2:00pm"
             },
             {
               "date": "2026-12-31",
@@ -5063,6 +5602,10 @@
             },
             {
               "date": "2026-12-31",
+              "time": "4:45pm"
+            },
+            {
+              "date": "2026-12-31",
               "time": "6:00pm"
             },
             {
@@ -5071,7 +5614,15 @@
             },
             {
               "date": "2027-01-01",
+              "time": "10:50am"
+            },
+            {
+              "date": "2027-01-01",
               "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "1:30pm"
             },
             {
               "date": "2027-01-01",
@@ -5079,7 +5630,15 @@
             },
             {
               "date": "2027-01-01",
+              "time": "4:20pm"
+            },
+            {
+              "date": "2027-01-01",
               "time": "6:00pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "7:10pm"
             },
             {
               "date": "2027-01-01",
@@ -5091,7 +5650,15 @@
             },
             {
               "date": "2027-01-02",
+              "time": "10:50am"
+            },
+            {
+              "date": "2027-01-02",
               "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "1:30pm"
             },
             {
               "date": "2027-01-02",
@@ -5099,7 +5666,15 @@
             },
             {
               "date": "2027-01-02",
+              "time": "4:20pm"
+            },
+            {
+              "date": "2027-01-02",
               "time": "6:00pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "7:10pm"
             },
             {
               "date": "2027-01-02",
@@ -5111,7 +5686,15 @@
             },
             {
               "date": "2027-01-03",
+              "time": "10:50am"
+            },
+            {
+              "date": "2027-01-03",
               "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "1:30pm"
             },
             {
               "date": "2027-01-03",
@@ -5119,7 +5702,15 @@
             },
             {
               "date": "2027-01-03",
+              "time": "4:20pm"
+            },
+            {
+              "date": "2027-01-03",
               "time": "6:00pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "7:10pm"
             },
             {
               "date": "2027-01-03",
@@ -5131,7 +5722,15 @@
             },
             {
               "date": "2027-01-04",
+              "time": "10:50am"
+            },
+            {
+              "date": "2027-01-04",
               "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "1:30pm"
             },
             {
               "date": "2027-01-04",
@@ -5139,7 +5738,15 @@
             },
             {
               "date": "2027-01-04",
+              "time": "4:20pm"
+            },
+            {
+              "date": "2027-01-04",
               "time": "6:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "7:10pm"
             },
             {
               "date": "2027-01-04",
@@ -5151,7 +5758,15 @@
             },
             {
               "date": "2027-01-05",
+              "time": "10:50am"
+            },
+            {
+              "date": "2027-01-05",
               "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "1:30pm"
             },
             {
               "date": "2027-01-05",
@@ -5159,7 +5774,15 @@
             },
             {
               "date": "2027-01-05",
+              "time": "4:20pm"
+            },
+            {
+              "date": "2027-01-05",
               "time": "6:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "7:10pm"
             },
             {
               "date": "2027-01-05",
@@ -5171,7 +5794,15 @@
             },
             {
               "date": "2027-01-06",
+              "time": "10:50am"
+            },
+            {
+              "date": "2027-01-06",
               "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "1:30pm"
             },
             {
               "date": "2027-01-06",
@@ -5179,7 +5810,15 @@
             },
             {
               "date": "2027-01-06",
+              "time": "4:20pm"
+            },
+            {
+              "date": "2027-01-06",
               "time": "6:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "7:10pm"
             },
             {
               "date": "2027-01-06",
@@ -5192,18 +5831,6 @@
         {
           "title": "Dune: Part Three",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "4:15pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "5:50pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:50pm"
-            },
             {
               "date": "2026-12-30",
               "time": "2:30pm"
@@ -5219,6 +5846,86 @@
             {
               "date": "2026-12-30",
               "time": "8:50pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2:20pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "7:10pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "8:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "7:10pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "8:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "7:10pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "8:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "7:10pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "8:30pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "2:30pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "7:10pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "8:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:55pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "7:10pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "8:35pm"
             }
           ],
           "note": null,
@@ -5228,24 +5935,96 @@
           "title": "The Angry Birds Movie 3",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "3:35pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "9:20am"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "11:35am"
-            },
-            {
               "date": "2026-12-30",
               "time": "1:50pm"
             },
             {
               "date": "2026-12-30",
               "time": "3:35pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "9:45am"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2:15pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "2:10pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:30am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "11:50am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:10pm"
             }
           ],
           "note": null,
@@ -5254,14 +6033,6 @@
         {
           "title": "King (Hindi)",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "4:05pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:00pm"
-            },
             {
               "date": "2026-12-30",
               "time": "4:05pm"
@@ -5284,7 +6055,15 @@
             },
             {
               "date": "2027-01-02",
+              "time": "4:00pm"
+            },
+            {
+              "date": "2027-01-02",
               "time": "7:50pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "3:50pm"
             },
             {
               "date": "2027-01-03",
@@ -5292,11 +6071,23 @@
             },
             {
               "date": "2027-01-04",
+              "time": "3:50pm"
+            },
+            {
+              "date": "2027-01-04",
               "time": "7:45pm"
             },
             {
               "date": "2027-01-05",
+              "time": "3:50pm"
+            },
+            {
+              "date": "2027-01-05",
               "time": "7:50pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "3:50pm"
             },
             {
               "date": "2027-01-06",
@@ -5310,16 +6101,36 @@
           "title": "The Hunger Games: Sunrise on the Reaping",
           "sessions": [
             {
-              "date": "2026-12-29",
+              "date": "2026-12-30",
               "time": "5:35pm"
             },
             {
-              "date": "2026-12-30",
-              "time": "12:20pm"
+              "date": "2026-12-31",
+              "time": "11:00am"
             },
             {
-              "date": "2026-12-30",
-              "time": "5:35pm"
+              "date": "2027-01-01",
+              "time": "4:35pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "4:35pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "4:35pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "4:35pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "4:35pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "4:35pm"
             }
           ],
           "note": null,
@@ -5329,49 +6140,36 @@
           "title": "Athimanoharam",
           "sessions": [
             {
-              "date": "2026-12-29",
+              "date": "2026-12-30",
               "time": "8:30pm"
             },
             {
-              "date": "2026-12-30",
-              "time": "8:30pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Disney's Hexed",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "9:40am"
+              "date": "2026-12-31",
+              "time": "5:10pm"
             },
             {
-              "date": "2026-12-30",
-              "time": "12:05pm"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Focker-In-Law",
-          "sessions": [
+              "date": "2027-01-01",
+              "time": "8:00pm"
+            },
             {
-              "date": "2026-12-30",
-              "time": "10:00am"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Little Monsters 2",
-          "sessions": [
+              "date": "2027-01-02",
+              "time": "8:00pm"
+            },
             {
-              "date": "2026-12-30",
-              "time": "9:50am"
+              "date": "2027-01-03",
+              "time": "8:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "8:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "8:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "8:00pm"
             }
           ],
           "note": null,
@@ -5389,12 +6187,24 @@
               "time": "12:00pm"
             },
             {
+              "date": "2026-12-31",
+              "time": "2:30pm"
+            },
+            {
               "date": "2027-01-01",
               "time": "9:35am"
             },
             {
               "date": "2027-01-01",
               "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:20pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "4:45pm"
             },
             {
               "date": "2027-01-02",
@@ -5405,12 +6215,115 @@
               "time": "12:00pm"
             },
             {
+              "date": "2027-01-02",
+              "time": "2:20pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "4:45pm"
+            },
+            {
               "date": "2027-01-03",
               "time": "9:35am"
             },
             {
               "date": "2027-01-03",
               "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:20pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "4:45pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:35am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "2:20pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "4:45pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:35am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "2:20pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "4:45pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:35am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "10:00am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:20pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "4:45pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "Disney's Hexed",
+          "sessions": [
+            {
+              "date": "2026-12-31",
+              "time": "9:50am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "9:40am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "9:40am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "9:40am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "9:40am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "9:40am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "9:40am"
             }
           ],
           "note": null,
@@ -5421,7 +6334,15 @@
           "sessions": [
             {
               "date": "2027-01-01",
+              "time": "11:40am"
+            },
+            {
+              "date": "2027-01-01",
               "time": "5:45pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "11:40am"
             },
             {
               "date": "2027-01-02",
@@ -5429,7 +6350,35 @@
             },
             {
               "date": "2027-01-03",
+              "time": "11:40am"
+            },
+            {
+              "date": "2027-01-03",
               "time": "5:40pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "11:40am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "5:45pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "11:40am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "5:45pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:20pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "6:00pm"
             }
           ],
           "note": null,
@@ -5523,7 +6472,7 @@
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:07:49+13:00",
+      "fetchedAt": "2026-12-30T13:01:28+13:00",
       "sourceUrl": "https://www.eventcinemas.co.nz/cinema/st-lukes/sessions"
     },
     "reading-newlynn": {
@@ -5548,25 +6497,19 @@
           "tags": []
         },
         {
-          "title": "The Angry Birds Movie 3",
-          "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
           "title": "Dr. Seuss' The Cat in the Hat",
           "sessions": [],
           "note": null,
           "tags": []
         },
         {
-          "title": "I Play Rocky",
+          "title": "The Angry Birds Movie 3",
           "sessions": [],
           "note": null,
           "tags": []
         },
         {
-          "title": "Hexed",
+          "title": "I Play Rocky",
           "sessions": [],
           "note": null,
           "tags": []
@@ -5588,20 +6531,73 @@
           "sessions": [],
           "note": null,
           "tags": []
-        },
-        {
-          "title": "Focker In-Law",
-          "sessions": [],
-          "note": null,
-          "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:07:51+13:00",
+      "fetchedAt": "2026-12-30T13:01:30+13:00",
       "sourceUrl": "https://www.flicks.co.nz/cinema/reading-lynnmall/"
     },
     "bridgeway": {
       "cinemaId": "bridgeway",
       "films": [
+        {
+          "title": "A Nun in the City",
+          "sessions": [
+            {
+              "date": "2026-12-31",
+              "time": "3:10pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "10:35am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "5:55pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "10:35am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "5:55pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "10:35am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "5:55pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "10:35am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "5:55pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "10:35am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "5:55pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "10:35am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "5:55pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
         {
           "title": "Artificial",
           "sessions": [
@@ -5619,6 +6615,18 @@
             {
               "date": "2026-12-30",
               "time": "1:15pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "12:15pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:50pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:40pm"
             }
           ],
           "note": null,
@@ -5628,16 +6636,12 @@
           "title": "Dune: Part Three",
           "sessions": [
             {
-              "date": "2026-12-29",
+              "date": "2026-12-30",
               "time": "7:20pm"
             },
             {
-              "date": "2026-12-30",
-              "time": "1:00pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "7:20pm"
+              "date": "2027-01-06",
+              "time": "7:30pm"
             }
           ],
           "note": null,
@@ -5674,6 +6678,74 @@
             {
               "date": "2027-01-01",
               "time": "10:30am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "3:20pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "8:00pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "12:50pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "3:20pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "8:00pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:50pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "3:20pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "8:00pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:50pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "3:20pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "8:00pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:50pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "3:20pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "8:00pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:50pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "3:20pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "8:00pm"
             }
           ],
           "note": null,
@@ -5694,12 +6766,52 @@
           "title": "La Bola Negra",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "3:25pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "3:50pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2:50pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:40pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "7:25pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "2:40pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "7:25pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "7:20pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "2:40pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "7:25pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "2:40pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "7:25pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "7:25pm"
             }
           ],
           "note": null,
@@ -5720,16 +6832,68 @@
           "title": "Minotaur",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "7:30pm"
-            },
-            {
               "date": "2026-12-30",
               "time": "1:05pm"
             },
             {
               "date": "2026-12-30",
               "time": "7:30pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "10:25am"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "4:45pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "12:55pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "12:40pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:40pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:40pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:40pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "7:45pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:40pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "7:45pm"
             }
           ],
           "note": null,
@@ -5773,17 +6937,6 @@
         {
           "title": "NT Live: Who's Afraid of Virginia Woolf?",
           "sessions": [],
-          "note": null,
-          "tags": []
-        },
-        {
-          "title": "Once Upon A Time In A Cinema",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "11:00am"
-            }
-          ],
           "note": null,
           "tags": []
         },
@@ -5837,22 +6990,63 @@
           "tags": []
         },
         {
-          "title": "Silent Friend",
-          "sessions": [
-            {
-              "date": "2026-12-30",
-              "time": "10:30am"
-            }
-          ],
-          "note": null,
-          "tags": []
-        },
-        {
           "title": "The Cat in the Hat",
           "sessions": [
             {
               "date": "2026-12-31",
               "time": "11:00am"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "1:10pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "10:45am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "12:25pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "12:25pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:25pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:25pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:25pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "10:30am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:25pm"
             }
           ],
           "note": null,
@@ -5862,22 +7056,6 @@
           "title": "The Debut",
           "sessions": [
             {
-              "date": "2026-12-29",
-              "time": "3:50pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:00pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:10pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "10:55am"
-            },
-            {
               "date": "2026-12-30",
               "time": "3:50pm"
             },
@@ -5888,6 +7066,110 @@
             {
               "date": "2026-12-30",
               "time": "8:10pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "10:40am"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "3:20pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "1:10pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "3:40pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "8:10pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "10:40am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "3:25pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "7:55pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "10:40am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "3:25pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "7:55pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "10:40am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "3:25pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "7:55pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "10:40am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "3:25pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "7:55pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "10:40am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "3:25pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "5:50pm"
             }
           ],
           "note": null,
@@ -5896,22 +7178,6 @@
         {
           "title": "The Lost Children of Tuam",
           "sessions": [
-            {
-              "date": "2026-12-29",
-              "time": "3:20pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "6:25pm"
-            },
-            {
-              "date": "2026-12-29",
-              "time": "8:10pm"
-            },
-            {
-              "date": "2026-12-30",
-              "time": "11:10am"
-            },
             {
               "date": "2026-12-30",
               "time": "3:20pm"
@@ -5923,6 +7189,66 @@
             {
               "date": "2026-12-30",
               "time": "8:35pm"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "10:30am"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "10:40am"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "5:40pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "10:45am"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "5:40pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "10:45am"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "5:30pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "10:45am"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "5:40pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "10:45am"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "5:40pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "10:55am"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "12:45pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "5:35pm"
             }
           ],
           "note": null,
@@ -5932,16 +7258,32 @@
           "title": "Wild Horse Nine",
           "sessions": [
             {
-              "date": "2026-12-29",
+              "date": "2026-12-30",
               "time": "5:10pm"
             },
             {
-              "date": "2026-12-30",
-              "time": "12:55pm"
+              "date": "2026-12-31",
+              "time": "12:50pm"
             },
             {
-              "date": "2026-12-30",
-              "time": "5:10pm"
+              "date": "2027-01-01",
+              "time": "5:50pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "5:35pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "5:35pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "5:35pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "5:35pm"
             }
           ],
           "note": null,
@@ -5951,19 +7293,74 @@
           "title": "You Can See Everything",
           "sessions": [
             {
-              "date": "2026-12-29",
+              "date": "2026-12-30",
               "time": "4:00pm"
             },
             {
-              "date": "2026-12-30",
-              "time": "4:00pm"
+              "date": "2026-12-31",
+              "time": "1:20pm"
+            },
+            {
+              "date": "2027-01-01",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "2:35pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "2:35pm"
+            }
+          ],
+          "note": null,
+          "tags": []
+        },
+        {
+          "title": "ZERO A.D.: The Birth of Christ",
+          "sessions": [
+            {
+              "date": "2027-01-01",
+              "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "12:35pm"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-05",
+              "time": "12:30pm"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "5:15pm"
             }
           ],
           "note": null,
           "tags": []
         }
       ],
-      "fetchedAt": "2026-12-29T15:07:52+13:00",
+      "fetchedAt": "2026-12-30T13:01:32+13:00",
       "sourceUrl": "https://ticketing.oz.veezi.com/sessions/?siteToken=cf4esppshx7mcjpd1c5j74xc70"
     }
   }
